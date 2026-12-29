@@ -67,4 +67,4 @@ SI textbook definitions, with OpenStax College Physics used as a curriculum refe
     st.markdown("[mdrefat57.2009@gmail.com](mailto:mdrefat57.2009@gmail.com)")
 
 import streamlit as st
-st.caption("Formula Engine v1.0.0 | © 2026 Md Refat. All rights reserved.")
+st.caption("Formula Engine v1.0.0 | © 2026 Md Rifat. All rights reserved.")
