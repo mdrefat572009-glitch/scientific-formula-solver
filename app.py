@@ -26,7 +26,6 @@ page = st.sidebar.radio("Navigate", [
     "Dashboard", "Intelligent Calculator", "Formula Library",
     "Scientific Constants", "Unit Converter", "Help & About"
 ])
-
 if page == "Dashboard":
     render_dashboard()
 elif page == "Intelligent Calculator":
@@ -61,3 +60,8 @@ Constants follow the CODATA 2022 recommended values published by NIST. Formula r
 SI textbook definitions, with OpenStax College Physics used as a curriculum reference.
 """)
     st.info("This is an educational aid. Verify important results against your course textbook or instructor.")
+O
+
+
+import streamlit as st
+st.caption("© 2026 Md Refat. All rights reserved.")
