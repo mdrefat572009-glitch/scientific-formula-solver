@@ -1,0 +1,1272 @@
+[
+  {
+    "id": "kin_v",
+    "name": "Velocity from acceleration",
+    "equation": "v = u + a*t",
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Kinematics",
+    "description": "Final velocity after constant acceleration.",
+    "variables": {
+      "v": {
+        "quantity": "final velocity",
+        "unit": "m/s",
+        "dimension": "L/T"
+      },
+      "u": {
+        "quantity": "initial velocity",
+        "unit": "m/s",
+        "dimension": "L/T"
+      },
+      "a": {
+        "quantity": "acceleration",
+        "unit": "m/s^2",
+        "dimension": "L/T^2"
+      },
+      "t": {
+        "quantity": "time",
+        "unit": "s",
+        "dimension": "T"
+      }
+    },
+    "target": "v",
+    "conditions": "Motion in a straight line with constant acceleration.",
+    "assumptions": "Acceleration is constant.",
+    "limitations": "Only valid for constant acceleration.",
+    "constants": {},
+    "example": "u=5 m/s, a=2 m/s^2, t=4 s gives v=13 m/s.",
+    "common_mistakes": "Do not mix km/h and m/s.",
+    "related": "kin_a",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "kin_a",
+    "name": "Acceleration from velocities",
+    "equation": "a = (v - u)/t",
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Kinematics",
+    "description": "Constant acceleration from change in velocity over time.",
+    "variables": {
+      "a": {
+        "quantity": "acceleration",
+        "unit": "m/s^2",
+        "dimension": "L/T^2"
+      },
+      "v": {
+        "quantity": "final velocity",
+        "unit": "m/s",
+        "dimension": "L/T"
+      },
+      "u": {
+        "quantity": "initial velocity",
+        "unit": "m/s",
+        "dimension": "L/T"
+      },
+      "t": {
+        "quantity": "time",
+        "unit": "s",
+        "dimension": "T"
+      }
+    },
+    "target": "a",
+    "conditions": "Initial and final velocities and elapsed time are known.",
+    "assumptions": "Acceleration is uniform over the interval.",
+    "limitations": "Fails for non-uniform acceleration.",
+    "constants": {},
+    "example": "u=5 m/s, v=25 m/s, t=4 s gives 5 m/s^2.",
+    "common_mistakes": "Forgetting that v-u is a vector change.",
+    "related": "kin_v",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "kin_s",
+    "name": "Displacement from initial velocity",
+    "equation": "s = u*t + 0.5*a*t^2",
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Kinematics",
+    "description": "Displacement under constant acceleration.",
+    "variables": {
+      "s": {
+        "quantity": "displacement",
+        "unit": "m",
+        "dimension": "L"
+      },
+      "u": {
+        "quantity": "initial velocity",
+        "unit": "m/s",
+        "dimension": "L/T"
+      },
+      "a": {
+        "quantity": "acceleration",
+        "unit": "m/s^2",
+        "dimension": "L/T^2"
+      },
+      "t": {
+        "quantity": "time",
+        "unit": "s",
+        "dimension": "T"
+      }
+    },
+    "target": "s",
+    "conditions": "Constant acceleration and straight-line motion.",
+    "assumptions": "Acceleration is constant; initial position is zero.",
+    "limitations": "Does not describe curved motion.",
+    "constants": {},
+    "example": "u=0, a=5, t=2 gives s=10 m.",
+    "common_mistakes": "Using speed instead of velocity.",
+    "related": "kin_v",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "kin_v2",
+    "name": "Velocity squared relation",
+    "equation": "v^2 = u^2 + 2*a*s",
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Kinematics",
+    "description": "Relates velocity, acceleration and displacement without time.",
+    "variables": {
+      "v": {
+        "quantity": "final velocity",
+        "unit": "m/s",
+        "dimension": "L/T"
+      },
+      "u": {
+        "quantity": "initial velocity",
+        "unit": "m/s",
+        "dimension": "L/T"
+      },
+      "a": {
+        "quantity": "acceleration",
+        "unit": "m/s^2",
+        "dimension": "L/T^2"
+      },
+      "s": {
+        "quantity": "displacement",
+        "unit": "m",
+        "dimension": "L"
+      }
+    },
+    "target": "v",
+    "conditions": "Constant acceleration in one dimension.",
+    "assumptions": "Acceleration is constant.",
+    "limitations": "Gives speed magnitude; direction needs separate reasoning.",
+    "constants": {},
+    "example": "u=0, a=2, s=9 gives v=6 m/s.",
+    "common_mistakes": "Ignoring the negative root.",
+    "related": "kin_s",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "newton2",
+    "name": "Newton's second law",
+    "equation": "F = m*a",
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Dynamics",
+    "description": "Net force equals mass times acceleration.",
+    "variables": {
+      "F": {
+        "quantity": "force",
+        "unit": "N",
+        "dimension": "M*L/T^2"
+      },
+      "m": {
+        "quantity": "mass",
+        "unit": "kg",
+        "dimension": "M"
+      },
+      "a": {
+        "quantity": "acceleration",
+        "unit": "m/s^2",
+        "dimension": "L/T^2"
+      }
+    },
+    "target": "F",
+    "conditions": "Net external force on a constant-mass object.",
+    "assumptions": "Mass is constant; F is the net force.",
+    "limitations": "Not valid for variable-mass systems or relativistic speeds.",
+    "constants": {},
+    "example": "m=10 kg, a=5 m/s^2 gives F=50 N.",
+    "common_mistakes": "Using one component as the net force.",
+    "related": "momentum",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "momentum",
+    "name": "Linear momentum",
+    "equation": "p = m*v",
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Dynamics",
+    "description": "Momentum is mass times velocity.",
+    "variables": {
+      "p": {
+        "quantity": "momentum",
+        "unit": "kg*m/s",
+        "dimension": "M*L/T"
+      },
+      "m": {
+        "quantity": "mass",
+        "unit": "kg",
+        "dimension": "M"
+      },
+      "v": {
+        "quantity": "velocity",
+        "unit": "m/s",
+        "dimension": "L/T"
+      }
+    },
+    "target": "p",
+    "conditions": "Classical motion with constant mass.",
+    "assumptions": "Speed is much less than the speed of light.",
+    "limitations": "Relativistic momentum needs the Lorentz factor.",
+    "constants": {},
+    "example": "m=2 kg, v=3 m/s gives p=6 kg*m/s.",
+    "common_mistakes": "Treating momentum as a scalar.",
+    "related": "newton2",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "weight",
+    "name": "Weight",
+    "equation": "W = m*g",
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Dynamics",
+    "description": "Gravitational force near Earth's surface.",
+    "variables": {
+      "W": {
+        "quantity": "weight",
+        "unit": "N",
+        "dimension": "M*L/T^2"
+      },
+      "m": {
+        "quantity": "mass",
+        "unit": "kg",
+        "dimension": "M"
+      },
+      "g": {
+        "quantity": "gravitational acceleration",
+        "unit": "m/s^2",
+        "dimension": "L/T^2"
+      }
+    },
+    "target": "W",
+    "conditions": "Near Earth's surface where g is approximately constant.",
+    "assumptions": "g is uniform over the object.",
+    "limitations": "Weight differs on other planets.",
+    "constants": {
+      "g": "g"
+    },
+    "example": "m=10 kg gives W about 98.1 N.",
+    "common_mistakes": "Confusing mass with weight.",
+    "related": "newton2",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "work",
+    "name": "Work done by a force",
+    "equation": "W = F*d*cos(theta)",
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Work, Energy and Power",
+    "description": "Work is the component of force along displacement.",
+    "variables": {
+      "W": {
+        "quantity": "work",
+        "unit": "J",
+        "dimension": "M*L^2/T^2"
+      },
+      "F": {
+        "quantity": "force",
+        "unit": "N",
+        "dimension": "M*L/T^2"
+      },
+      "d": {
+        "quantity": "displacement",
+        "unit": "m",
+        "dimension": "L"
+      },
+      "theta": {
+        "quantity": "angle",
+        "unit": "rad",
+        "dimension": "dimensionless"
+      }
+    },
+    "target": "W",
+    "conditions": "Constant force and straight displacement.",
+    "assumptions": "Force magnitude and angle are constant.",
+    "limitations": "For a varying force, integrate F over displacement.",
+    "constants": {},
+    "example": "F=10 N, d=2 m, theta=0 gives W=20 J.",
+    "common_mistakes": "Using degrees in a formula expecting radians without conversion.",
+    "related": "kinetic_energy",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "kinetic_energy",
+    "name": "Kinetic energy",
+    "equation": "KE = 0.5*m*v^2",
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Work, Energy and Power",
+    "description": "Energy possessed by a moving mass.",
+    "variables": {
+      "KE": {
+        "quantity": "kinetic energy",
+        "unit": "J",
+        "dimension": "M*L^2/T^2"
+      },
+      "m": {
+        "quantity": "mass",
+        "unit": "kg",
+        "dimension": "M"
+      },
+      "v": {
+        "quantity": "speed",
+        "unit": "m/s",
+        "dimension": "L/T"
+      }
+    },
+    "target": "KE",
+    "conditions": "Classical mechanics.",
+    "assumptions": "Speed is much less than c.",
+    "limitations": "Relativistic kinetic energy differs.",
+    "constants": {},
+    "example": "m=2 kg, v=3 m/s gives KE=9 J.",
+    "common_mistakes": "Using velocity instead of speed squared.",
+    "related": "work",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "potential_energy",
+    "name": "Gravitational potential energy",
+    "equation": "PE = m*g*h",
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Work, Energy and Power",
+    "description": "Change in gravitational potential energy near Earth.",
+    "variables": {
+      "PE": {
+        "quantity": "potential energy",
+        "unit": "J",
+        "dimension": "M*L^2/T^2"
+      },
+      "m": {
+        "quantity": "mass",
+        "unit": "kg",
+        "dimension": "M"
+      },
+      "g": {
+        "quantity": "gravitational acceleration",
+        "unit": "m/s^2",
+        "dimension": "L/T^2"
+      },
+      "h": {
+        "quantity": "height",
+        "unit": "m",
+        "dimension": "L"
+      }
+    },
+    "target": "PE",
+    "conditions": "Uniform gravitational field near Earth's surface.",
+    "assumptions": "g is constant over the height change.",
+    "limitations": "Not for very large height changes.",
+    "constants": {
+      "g": "g"
+    },
+    "example": "m=2 kg, h=5 m gives PE about 98.1 J.",
+    "common_mistakes": "Forgetting the reference level.",
+    "related": "weight",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "power",
+    "name": "Mechanical power",
+    "equation": "P = W/t",
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Work, Energy and Power",
+    "description": "Rate of doing work.",
+    "variables": {
+      "P": {
+        "quantity": "power",
+        "unit": "W",
+        "dimension": "M*L^2/T^3"
+      },
+      "W": {
+        "quantity": "work",
+        "unit": "J",
+        "dimension": "M*L^2/T^2"
+      },
+      "t": {
+        "quantity": "time",
+        "unit": "s",
+        "dimension": "T"
+      }
+    },
+    "target": "P",
+    "conditions": "Average power over a time interval.",
+    "assumptions": "Work is done at a steady average rate.",
+    "limitations": "Instantaneous power may differ.",
+    "constants": {},
+    "example": "W=100 J in t=5 s gives P=20 W.",
+    "common_mistakes": "Using energy in kWh without converting to J.",
+    "related": "work",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "density",
+    "name": "Density",
+    "equation": "rho = m/V",
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Properties of Matter",
+    "description": "Mass per unit volume.",
+    "variables": {
+      "rho": {
+        "quantity": "density",
+        "unit": "kg/m^3",
+        "dimension": "M/L^3"
+      },
+      "m": {
+        "quantity": "mass",
+        "unit": "kg",
+        "dimension": "M"
+      },
+      "V": {
+        "quantity": "volume",
+        "unit": "m^3",
+        "dimension": "L^3"
+      }
+    },
+    "target": "rho",
+    "conditions": "Uniform material sample.",
+    "assumptions": "The sample has uniform composition.",
+    "limitations": "Not the bulk density of a porous or mixed material unless stated.",
+    "constants": {},
+    "example": "m=2 kg, V=0.5 m^3 gives 4 kg/m^3.",
+    "common_mistakes": "Using mL without converting to m^3.",
+    "related": "pressure",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "pressure",
+    "name": "Pressure",
+    "equation": "P = F/A",
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Properties of Matter",
+    "description": "Force acting perpendicular to an area.",
+    "variables": {
+      "P": {
+        "quantity": "pressure",
+        "unit": "Pa",
+        "dimension": "M/(L*T^2)"
+      },
+      "F": {
+        "quantity": "force",
+        "unit": "N",
+        "dimension": "M*L/T^2"
+      },
+      "A": {
+        "quantity": "area",
+        "unit": "m^2",
+        "dimension": "L^2"
+      }
+    },
+    "target": "P",
+    "conditions": "Force is perpendicular to the surface.",
+    "assumptions": "Force is uniformly distributed.",
+    "limitations": "For fluids at depth use hydrostatic pressure.",
+    "constants": {},
+    "example": "F=100 N on 2 m^2 gives 50 Pa.",
+    "common_mistakes": "Mixing Pa with atm.",
+    "related": "density",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "grav_force",
+    "name": "Newtonian gravitation",
+    "equation": "F = G*m1*m2/r^2",
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Gravitation",
+    "description": "Attractive force between two point masses.",
+    "variables": {
+      "F": {
+        "quantity": "gravitational force",
+        "unit": "N",
+        "dimension": "M*L/T^2"
+      },
+      "m1": {
+        "quantity": "mass 1",
+        "unit": "kg",
+        "dimension": "M"
+      },
+      "m2": {
+        "quantity": "mass 2",
+        "unit": "kg",
+        "dimension": "M"
+      },
+      "r": {
+        "quantity": "separation",
+        "unit": "m",
+        "dimension": "L"
+      }
+    },
+    "target": "F",
+    "conditions": "Two spherically symmetric masses or point masses.",
+    "assumptions": "Masses are outside each other; no other forces dominate.",
+    "limitations": "Not valid for strong gravitational fields.",
+    "constants": {
+      "G": "G"
+    },
+    "example": "Two 10 kg masses 1 m apart attract with about 6.67e-9 N.",
+    "common_mistakes": "Using diameter instead of separation.",
+    "related": "weight",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "coulomb",
+    "name": "Coulomb's law",
+    "equation": "F = k_e*q1*q2/r^2",
+    "subject": "Physics",
+    "chapter": "Electricity",
+    "topic": "Electrostatics",
+    "description": "Electric force between two point charges.",
+    "variables": {
+      "F": {
+        "quantity": "electric force",
+        "unit": "N",
+        "dimension": "M*L/T^2"
+      },
+      "q1": {
+        "quantity": "charge 1",
+        "unit": "C",
+        "dimension": "I*T"
+      },
+      "q2": {
+        "quantity": "charge 2",
+        "unit": "C",
+        "dimension": "I*T"
+      },
+      "r": {
+        "quantity": "separation",
+        "unit": "m",
+        "dimension": "L"
+      }
+    },
+    "target": "F",
+    "conditions": "Point charges at rest in vacuum.",
+    "assumptions": "Charges are stationary and point-like.",
+    "limitations": "Sign gives direction; magnitude uses absolute charges.",
+    "constants": {
+      "k_e": "k_e"
+    },
+    "example": "q1=q2=1e-6 C at 1 m gives about 8.99e-3 N.",
+    "common_mistakes": "Dropping the sign convention.",
+    "related": "ohm",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "ohm",
+    "name": "Ohm's law",
+    "equation": "V = I*R",
+    "subject": "Physics",
+    "chapter": "Electricity",
+    "topic": "Current Electricity",
+    "description": "Voltage across a resistor.",
+    "variables": {
+      "V": {
+        "quantity": "voltage",
+        "unit": "V",
+        "dimension": "M*L^2/(T^3*I)"
+      },
+      "I": {
+        "quantity": "current",
+        "unit": "A",
+        "dimension": "I"
+      },
+      "R": {
+        "quantity": "resistance",
+        "unit": "ohm",
+        "dimension": "M*L^2/(T^3*I^2)"
+      }
+    },
+    "target": "V",
+    "conditions": "Ohmic conductor at constant temperature.",
+    "assumptions": "Resistance is constant.",
+    "limitations": "Non-ohmic devices do not follow a fixed R.",
+    "constants": {},
+    "example": "I=2 A, R=5 ohm gives V=10 V.",
+    "common_mistakes": "Using mA without converting to A.",
+    "related": "electrical_power",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "electrical_power",
+    "name": "Electrical power",
+    "equation": "P = V*I",
+    "subject": "Physics",
+    "chapter": "Electricity",
+    "topic": "Current Electricity",
+    "description": "Power delivered by an electrical component.",
+    "variables": {
+      "P": {
+        "quantity": "power",
+        "unit": "W",
+        "dimension": "M*L^2/T^3"
+      },
+      "V": {
+        "quantity": "voltage",
+        "unit": "V",
+        "dimension": "M*L^2/(T^3*I)"
+      },
+      "I": {
+        "quantity": "current",
+        "unit": "A",
+        "dimension": "I"
+      }
+    },
+    "target": "P",
+    "conditions": "Direct current or instantaneous AC values.",
+    "assumptions": "Voltage and current are measured at the same instant.",
+    "limitations": "AC average power needs power factor.",
+    "constants": {},
+    "example": "V=10 V, I=2 A gives 20 W.",
+    "common_mistakes": "Using peak AC values as RMS values.",
+    "related": "ohm",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "wave",
+    "name": "Wave speed",
+    "equation": "v = f*lam",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "topic": "Waves",
+    "description": "Speed of a periodic wave.",
+    "variables": {
+      "v": {
+        "quantity": "wave speed",
+        "unit": "m/s",
+        "dimension": "L/T"
+      },
+      "f": {
+        "quantity": "frequency",
+        "unit": "Hz",
+        "dimension": "1/T"
+      },
+      "lam": {
+        "quantity": "wavelength",
+        "unit": "m",
+        "dimension": "L"
+      }
+    },
+    "target": "v",
+    "conditions": "Linear wave in a uniform medium.",
+    "assumptions": "Frequency and wavelength are constant.",
+    "limitations": "Medium properties determine speed.",
+    "constants": {},
+    "example": "f=50 Hz, lambda=2 m gives 100 m/s.",
+    "common_mistakes": "Using period instead of frequency.",
+    "related": "frequency",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "frequency",
+    "name": "Frequency and period",
+    "equation": "f = 1/T",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "topic": "Waves",
+    "description": "Frequency is the reciprocal of period.",
+    "variables": {
+      "f": {
+        "quantity": "frequency",
+        "unit": "Hz",
+        "dimension": "1/T"
+      },
+      "T": {
+        "quantity": "period",
+        "unit": "s",
+        "dimension": "T"
+      }
+    },
+    "target": "f",
+    "conditions": "Periodic motion.",
+    "assumptions": "The motion repeats exactly each period.",
+    "limitations": "Instantaneous frequency can differ in modulated signals.",
+    "constants": {},
+    "example": "T=0.5 s gives f=2 Hz.",
+    "common_mistakes": "Using milliseconds without conversion.",
+    "related": "wave",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "ideal_gas",
+    "name": "Ideal gas law",
+    "equation": "P*V = n*R*T",
+    "subject": "Chemistry",
+    "chapter": "Gas Laws",
+    "topic": "Ideal Gas Equation",
+    "description": "Relates pressure, volume, amount and temperature of an ideal gas.",
+    "variables": {
+      "P": {
+        "quantity": "pressure",
+        "unit": "Pa",
+        "dimension": "M/(L*T^2)"
+      },
+      "V": {
+        "quantity": "volume",
+        "unit": "m^3",
+        "dimension": "L^3"
+      },
+      "n": {
+        "quantity": "amount",
+        "unit": "mol",
+        "dimension": "N"
+      },
+      "T": {
+        "quantity": "temperature",
+        "unit": "K",
+        "dimension": "Theta"
+      }
+    },
+    "target": "P",
+    "conditions": "Low pressure and high temperature relative to the gas's critical point.",
+    "assumptions": "Gas molecules do not interact except through elastic collisions.",
+    "limitations": "Real gases deviate at high pressure or near condensation.",
+    "constants": {
+      "R": "R"
+    },
+    "example": "1 mol at 273.15 K and 101325 Pa occupies about 0.0224 m^3.",
+    "common_mistakes": "Using Celsius instead of kelvin.",
+    "related": "moles",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "moles",
+    "name": "Moles from mass",
+    "equation": "n = m/M",
+    "subject": "Chemistry",
+    "chapter": "Mole Concept",
+    "topic": "Mole Calculations",
+    "description": "Amount of substance from mass and molar mass.",
+    "variables": {
+      "n": {
+        "quantity": "amount",
+        "unit": "mol",
+        "dimension": "N"
+      },
+      "m": {
+        "quantity": "mass",
+        "unit": "g",
+        "dimension": "M"
+      },
+      "M": {
+        "quantity": "molar mass",
+        "unit": "g/mol",
+        "dimension": "M/N"
+      }
+    },
+    "target": "n",
+    "conditions": "Pure substance with known molar mass.",
+    "assumptions": "The sample contains only the specified substance.",
+    "limitations": "Mixtures require an effective molar mass.",
+    "constants": {},
+    "example": "18 g water (M=18 g/mol) gives 1 mol.",
+    "common_mistakes": "Using grams without matching g/mol.",
+    "related": "molarity",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "molarity",
+    "name": "Molar concentration",
+    "equation": "C = n/V",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "topic": "Concentration",
+    "description": "Amount of solute per volume of solution.",
+    "variables": {
+      "C": {
+        "quantity": "concentration",
+        "unit": "mol/L",
+        "dimension": "N/L^3"
+      },
+      "n": {
+        "quantity": "amount",
+        "unit": "mol",
+        "dimension": "N"
+      },
+      "V": {
+        "quantity": "volume",
+        "unit": "L",
+        "dimension": "L^3"
+      }
+    },
+    "target": "C",
+    "conditions": "Solution volume is known and solute is fully dissolved.",
+    "assumptions": "Volume refers to solution, not solvent.",
+    "limitations": "Temperature can change volume slightly.",
+    "constants": {},
+    "example": "0.5 mol in 2 L gives 0.25 mol/L.",
+    "common_mistakes": "Using solvent volume instead of solution volume.",
+    "related": "dilution",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "dilution",
+    "name": "Dilution equation",
+    "equation": "C1*V1 = C2*V2",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "topic": "Dilution",
+    "description": "Conservation of solute during dilution.",
+    "variables": {
+      "C1": {
+        "quantity": "initial concentration",
+        "unit": "mol/L",
+        "dimension": "N/L^3"
+      },
+      "V1": {
+        "quantity": "initial volume",
+        "unit": "L",
+        "dimension": "L^3"
+      },
+      "C2": {
+        "quantity": "final concentration",
+        "unit": "mol/L",
+        "dimension": "N/L^3"
+      },
+      "V2": {
+        "quantity": "final volume",
+        "unit": "L",
+        "dimension": "L^3"
+      }
+    },
+    "target": "C2",
+    "conditions": "Only solvent is added; no reaction occurs.",
+    "assumptions": "Amount of solute is conserved.",
+    "limitations": "Cannot be used when solute reacts or precipitates.",
+    "constants": {},
+    "example": "10 mL of 1 M diluted to 100 mL gives 0.1 M.",
+    "common_mistakes": "Mixing mL and L.",
+    "related": "molarity",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "heat",
+    "name": "Sensible heat",
+    "equation": "Q = m*c*DeltaT",
+    "subject": "Chemistry",
+    "chapter": "Thermochemistry",
+    "topic": "Calorimetry",
+    "description": "Heat needed to change temperature without a phase change.",
+    "variables": {
+      "Q": {
+        "quantity": "heat",
+        "unit": "J",
+        "dimension": "M*L^2/T^2"
+      },
+      "m": {
+        "quantity": "mass",
+        "unit": "kg",
+        "dimension": "M"
+      },
+      "c": {
+        "quantity": "specific heat capacity",
+        "unit": "J/(kg*K)",
+        "dimension": "L^2/(T^2*Theta)"
+      },
+      "DeltaT": {
+        "quantity": "temperature change",
+        "unit": "K",
+        "dimension": "Theta"
+      }
+    },
+    "target": "Q",
+    "conditions": "No phase transition occurs.",
+    "assumptions": "Specific heat is approximately constant over the temperature range.",
+    "limitations": "Latent heat is separate during melting or boiling.",
+    "constants": {},
+    "example": "2 kg water with c=4186 J/(kg*K) heated 10 K needs about 83.7 kJ.",
+    "common_mistakes": "Using Celsius difference incorrectly (a difference is numerically the same in K).",
+    "related": "ideal_gas",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "percent_yield",
+    "name": "Percent yield",
+    "equation": "Y = (actual/theoretical)*100",
+    "subject": "Chemistry",
+    "chapter": "Stoichiometry",
+    "topic": "Yield",
+    "description": "Percentage of theoretical product obtained.",
+    "variables": {
+      "Y": {
+        "quantity": "percent yield",
+        "unit": "%",
+        "dimension": "dimensionless"
+      },
+      "actual": {
+        "quantity": "actual yield",
+        "unit": "g",
+        "dimension": "M"
+      },
+      "theoretical": {
+        "quantity": "theoretical yield",
+        "unit": "g",
+        "dimension": "M"
+      }
+    },
+    "target": "Y",
+    "conditions": "Same product and units for actual and theoretical yields.",
+    "assumptions": "Theoretical yield is calculated from the limiting reactant.",
+    "limitations": "Not a purity measurement unless stated.",
+    "constants": {},
+    "example": "Actual 8 g from theoretical 10 g gives 80%.",
+    "common_mistakes": "Using impure mass as pure product mass.",
+    "related": "moles",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "circle_area",
+    "name": "Area of a circle",
+    "equation": "A = pi*r^2",
+    "subject": "Mathematics",
+    "chapter": "Geometry",
+    "topic": "Circles",
+    "description": "Area enclosed by a circle.",
+    "variables": {
+      "A": {
+        "quantity": "area",
+        "unit": "m^2",
+        "dimension": "L^2"
+      },
+      "r": {
+        "quantity": "radius",
+        "unit": "m",
+        "dimension": "L"
+      }
+    },
+    "target": "A",
+    "conditions": "Euclidean circle.",
+    "assumptions": "Radius is positive.",
+    "limitations": "For an ellipse use pi*a*b.",
+    "constants": {},
+    "example": "r=3 m gives about 28.27 m^2.",
+    "common_mistakes": "Using diameter as radius.",
+    "related": "circumference",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "circumference",
+    "name": "Circumference of a circle",
+    "equation": "C = 2*pi*r",
+    "subject": "Mathematics",
+    "chapter": "Geometry",
+    "topic": "Circles",
+    "description": "Distance around a circle.",
+    "variables": {
+      "C": {
+        "quantity": "circumference",
+        "unit": "m",
+        "dimension": "L"
+      },
+      "r": {
+        "quantity": "radius",
+        "unit": "m",
+        "dimension": "L"
+      }
+    },
+    "target": "C",
+    "conditions": "Euclidean circle.",
+    "assumptions": "Radius is positive.",
+    "limitations": "Arc length is only part of the circumference.",
+    "constants": {},
+    "example": "r=2 m gives about 12.57 m.",
+    "common_mistakes": "Confusing circumference with area.",
+    "related": "circle_area",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "pythagoras",
+    "name": "Pythagorean theorem",
+    "equation": "c^2 = a^2 + b^2",
+    "subject": "Mathematics",
+    "chapter": "Geometry",
+    "topic": "Triangles",
+    "description": "Relationship among sides of a right triangle.",
+    "variables": {
+      "c": {
+        "quantity": "hypotenuse",
+        "unit": "m",
+        "dimension": "L"
+      },
+      "a": {
+        "quantity": "leg a",
+        "unit": "m",
+        "dimension": "L"
+      },
+      "b": {
+        "quantity": "leg b",
+        "unit": "m",
+        "dimension": "L"
+      }
+    },
+    "target": "c",
+    "conditions": "Right-angled triangle in a plane.",
+    "assumptions": "The angle opposite c is 90 degrees.",
+    "limitations": "For non-right triangles use the cosine rule.",
+    "constants": {},
+    "example": "a=3, b=4 gives c=5.",
+    "common_mistakes": "Forgetting the positive square root for a length.",
+    "related": "distance",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "distance",
+    "name": "Distance between two points",
+    "equation": "d = sqrt((x2-x1)^2 + (y2-y1)^2)",
+    "subject": "Mathematics",
+    "chapter": "Coordinate Geometry",
+    "topic": "Distance",
+    "description": "Euclidean distance between two points.",
+    "variables": {
+      "d": {
+        "quantity": "distance",
+        "unit": "m",
+        "dimension": "L"
+      },
+      "x1": {
+        "quantity": "x1",
+        "unit": "m",
+        "dimension": "L"
+      },
+      "y1": {
+        "quantity": "y1",
+        "unit": "m",
+        "dimension": "L"
+      },
+      "x2": {
+        "quantity": "x2",
+        "unit": "m",
+        "dimension": "L"
+      },
+      "y2": {
+        "quantity": "y2",
+        "unit": "m",
+        "dimension": "L"
+      }
+    },
+    "target": "d",
+    "conditions": "Cartesian plane with equal scales on axes.",
+    "assumptions": "Coordinates use the same units.",
+    "limitations": "For Earth's surface use great-circle distance.",
+    "constants": {},
+    "example": "Points (0,0) and (3,4) are 5 units apart.",
+    "common_mistakes": "Subtracting coordinates in the wrong order (squared, so usually harmless).",
+    "related": "pythagoras",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "slope",
+    "name": "Slope of a line",
+    "equation": "m = (y2-y1)/(x2-x1)",
+    "subject": "Mathematics",
+    "chapter": "Coordinate Geometry",
+    "topic": "Straight Lines",
+    "description": "Gradient between two points.",
+    "variables": {
+      "m": {
+        "quantity": "slope",
+        "unit": "dimensionless",
+        "dimension": "dimensionless"
+      },
+      "x1": {
+        "quantity": "x1",
+        "unit": "m",
+        "dimension": "L"
+      },
+      "y1": {
+        "quantity": "y1",
+        "unit": "m",
+        "dimension": "L"
+      },
+      "x2": {
+        "quantity": "x2",
+        "unit": "m",
+        "dimension": "L"
+      },
+      "y2": {
+        "quantity": "y2",
+        "unit": "m",
+        "dimension": "L"
+      }
+    },
+    "target": "m",
+    "conditions": "x1 and x2 are different.",
+    "assumptions": "The line is not vertical.",
+    "limitations": "A vertical line has undefined slope.",
+    "constants": {},
+    "example": "Points (1,2) and (3,6) give slope 2.",
+    "common_mistakes": "Dividing by zero for a vertical line.",
+    "related": "distance",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "triangle_area",
+    "name": "Area of a triangle",
+    "equation": "A = 0.5*b*h",
+    "subject": "Mathematics",
+    "chapter": "Geometry",
+    "topic": "Triangles",
+    "description": "Area from base and perpendicular height.",
+    "variables": {
+      "A": {
+        "quantity": "area",
+        "unit": "m^2",
+        "dimension": "L^2"
+      },
+      "b": {
+        "quantity": "base",
+        "unit": "m",
+        "dimension": "L"
+      },
+      "h": {
+        "quantity": "height",
+        "unit": "m",
+        "dimension": "L"
+      }
+    },
+    "target": "A",
+    "conditions": "h is perpendicular to b.",
+    "assumptions": "The base and height use the same length unit.",
+    "limitations": "For arbitrary sides use Heron's formula.",
+    "constants": {},
+    "example": "b=6 m, h=4 m gives 12 m^2.",
+    "common_mistakes": "Using a slanted side as height.",
+    "related": "pythagoras",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "sphere_volume",
+    "name": "Volume of a sphere",
+    "equation": "V = (4/3)*pi*r^3",
+    "subject": "Mathematics",
+    "chapter": "Geometry",
+    "topic": "Solids",
+    "description": "Volume enclosed by a sphere.",
+    "variables": {
+      "V": {
+        "quantity": "volume",
+        "unit": "m^3",
+        "dimension": "L^3"
+      },
+      "r": {
+        "quantity": "radius",
+        "unit": "m",
+        "dimension": "L"
+      }
+    },
+    "target": "V",
+    "conditions": "Euclidean sphere.",
+    "assumptions": "Radius is positive.",
+    "limitations": "Surface-area formulas are different.",
+    "constants": {},
+    "example": "r=3 m gives about 113.1 m^3.",
+    "common_mistakes": "Using diameter instead of radius.",
+    "related": "circle_area",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "simple_interest",
+    "name": "Simple interest",
+    "equation": "I = P*r*t",
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Finance",
+    "description": "Interest that is not compounded.",
+    "variables": {
+      "I": {
+        "quantity": "interest",
+        "unit": "currency",
+        "dimension": "dimensionless"
+      },
+      "P": {
+        "quantity": "principal",
+        "unit": "currency",
+        "dimension": "dimensionless"
+      },
+      "r": {
+        "quantity": "rate",
+        "unit": "1/year",
+        "dimension": "1/T"
+      },
+      "t": {
+        "quantity": "time",
+        "unit": "year",
+        "dimension": "T"
+      }
+    },
+    "target": "I",
+    "conditions": "Simple interest with a constant annual rate.",
+    "assumptions": "Rate is expressed as a decimal.",
+    "limitations": "Not appropriate for compounding accounts.",
+    "constants": {},
+    "example": "P=1000, r=0.05, t=2 gives 100.",
+    "common_mistakes": "Using 5 instead of 0.05 for 5%.",
+    "related": "compound_amount",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  },
+  {
+    "id": "compound_amount",
+    "name": "Compound amount",
+    "equation": "A = P*(1+r/n)^(n*t)",
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Finance",
+    "description": "Future value with compound interest.",
+    "variables": {
+      "A": {
+        "quantity": "amount",
+        "unit": "currency",
+        "dimension": "dimensionless"
+      },
+      "P": {
+        "quantity": "principal",
+        "unit": "currency",
+        "dimension": "dimensionless"
+      },
+      "r": {
+        "quantity": "annual rate",
+        "unit": "1/year",
+        "dimension": "1/T"
+      },
+      "n": {
+        "quantity": "compounds per year",
+        "unit": "1/year",
+        "dimension": "1/T"
+      },
+      "t": {
+        "quantity": "time",
+        "unit": "year",
+        "dimension": "T"
+      }
+    },
+    "target": "A",
+    "conditions": "Interest is reinvested at the stated nominal rate.",
+    "assumptions": "Rate and time use the same yearly basis.",
+    "limitations": "Does not include fees or taxes.",
+    "constants": {},
+    "example": "P=1000, r=0.05, n=12, t=2 gives about 1104.94.",
+    "common_mistakes": "Using an effective annual rate as the nominal rate.",
+    "related": "simple_interest",
+    "source": "OpenStax College Physics / standard SI textbook relationship"
+  }
+]
