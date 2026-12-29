@@ -60,7 +60,6 @@ Constants follow the CODATA 2022 recommended values published by NIST. Formula r
 SI textbook definitions, with OpenStax College Physics used as a curriculum reference.
 """)
     st.info("This is an educational aid. Verify important results against your course textbook or instructor.")
-O
 
 
 import streamlit as st
