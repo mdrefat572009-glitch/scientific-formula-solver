@@ -60,7 +60,11 @@ Constants follow the CODATA 2022 recommended values published by NIST. Formula r
 SI textbook definitions, with OpenStax College Physics used as a curriculum reference.
 """)
     st.info("This is an educational aid. Verify important results against your course textbook or instructor.")
-
+st.divider()
+st.subheader("Contact")
+st.write("**Md Rifat**")
+st.write("For help, questions, or feedback, please contact:")
+st.markdown("[mdrefat57.2009@gmail.com](mailto:mdrefat57.2009@gmail.com)")
 
 import streamlit as st
 st.caption("Formula Engine v1.0.0 | © 2026 Md Refat. All rights reserved.")
