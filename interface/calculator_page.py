@@ -101,18 +101,6 @@ def render_calculator():
     else:
         st.metric(target, f"{format_number(result['value'])} {result['unit']}")
     st.write(explain_result(formula, result))
-        if result["ambiguous"]:
-            history_result = ", ".join(
-                f"{format_number(value)} {result['unit']}"
-                for value in result["values"]
-            )
-        else:
-            history_result = f"{format_number(result['value'])} {result['unit']}"
-
-        add_history(
-            f"{target}: {result['substituted']}",
-            history_result,
-        )
     with st.expander("Assumptions, conditions and limitations"):
         st.markdown("**Conditions**")
         for item in formula.get("conditions", []): st.write(f"- {item}")
