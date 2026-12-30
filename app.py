@@ -7,6 +7,7 @@ import streamlit as st
 
 from interface.dashboard import render_dashboard
 from interface.calculator_page import render_calculator
+from interface.history import render_history
 from interface.formula_library import render_library
 from interface.constants_page import render_constants
 from interface.converter_page import render_converter
@@ -20,7 +21,36 @@ st.markdown("""
 .small-note {color: #596579; font-size: 0.9rem;}
 </style>
 """, unsafe_allow_html=True)
+def render_intelligent_calculator():
+    if "calc_mode" not in st.session_state:
+        st.session_state.calc_mode = None
 
+    if st.session_state.calc_mode is None:
+        st.title("Intelligent Calculator")
+        st.write("Choose what you want to do:")
+
+        col1, col2 = st.columns(2)
+
+        with col1:
+            if st.button("Formula Calculator", use_container_width=True):
+                st.session_state.calc_mode = "calculator"
+                st.rerun()
+
+        with col2:
+            if st.button("Calculation History", use_container_width=True):
+                st.session_state.calc_mode = "history"
+                st.rerun()
+
+        return
+
+    if st.button("Back to choices"):
+        st.session_state.calc_mode = None
+        st.rerun()
+
+    if st.session_state.calc_mode == "calculator":
+        render_calculator()
+    else:
+        render_history()
 st.sidebar.title("Scientific Solver")
 page = st.sidebar.radio("Navigate", [
     "Dashboard", "Intelligent Calculator", "Formula Library",
@@ -29,7 +59,7 @@ page = st.sidebar.radio("Navigate", [
 if page == "Dashboard":
     render_dashboard()
 elif page == "Intelligent Calculator":
-    render_calculator()
+        render_intelligent_calculator()
 elif page == "Formula Library":
     render_library()
 elif page == "Scientific Constants":
