@@ -80,6 +80,19 @@ def render_calculator():
 
     try:
         result = calculate(formula, known, db)
+        history_result = (
+            ", ".join(
+                f"{format_number(value)} {result['unit']}"
+                for value in result["values"]
+            )
+            if result["ambiguous"]
+            else f"{format_number(result['value'])} {result['unit']}"
+        )
+
+        add_history(
+            f"{target}: {result['substituted']}",
+            history_result,
+        )
     except Exception as exc:
         st.error(f"The calculation could not be completed safely: {exc}")
         return
