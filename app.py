@@ -5,6 +5,8 @@ Run with:  streamlit run app.py
 """
 import streamlit as st
 
+from utils.i18n import render_language_selector
+
 from interface.dashboard import render_dashboard
 from interface.calculator_page import render_calculator
 from interface.history import render_history
@@ -12,8 +14,13 @@ from interface.formula_library import render_library
 from interface.constants_page import render_constants
 from interface.converter_page import render_converter
 
-st.set_page_config(page_title="Scientific Formula Solver", page_icon="⚛️", layout="wide")
+st.set_page_config(
+    page_title="Scientific Formula Solver",
+    page_icon="⚛️",
+    layout="wide",
+)
 
+render_language_selector()
 st.markdown("""
 <style>
 .block-container {padding-top: 2rem; max-width: 1180px;}
