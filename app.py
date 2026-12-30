@@ -6,20 +6,6 @@ Run with:  streamlit run app.py
 import streamlit as st
 
 from utils.i18n import render_language_selector
-st.markdown(
-    """
-    <style>
-    div[data-testid="stPopover"] {
-        position: fixed;
-        top: 4.2rem;
-        left: 1rem;
-        right: auto;
-        z-index: 9999;
-    }
-    </style>
-    """,
-    unsafe_allow_html=True,
-)
 from interface.dashboard import render_dashboard
 from interface.calculator_page import render_calculator
 from interface.history import render_history

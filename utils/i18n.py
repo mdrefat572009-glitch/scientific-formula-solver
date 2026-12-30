@@ -69,13 +69,16 @@ def localized(item, field, default=""):
 
 
 def render_language_selector():
+    st.markdown("<div style='height: 2rem;'></div>", unsafe_allow_html=True)
+
+
     current = current_lang()
     current_name = "বাংলা" if current == "bn" else "English"
     names = list(LANGUAGES.keys())
 
-    left, right = st.columns([8, 1])
+    left, right = st.columns([1, 9])
 
-    with right:
+    with left:
         with st.popover("⚙️", help=t("language")):
             st.markdown(f"**{t('language')}**")
 
