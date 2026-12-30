@@ -56,10 +56,20 @@ page = st.sidebar.radio("Navigate", [
     "Dashboard", "Intelligent Calculator", "Formula Library",
     "Scientific Constants", "Unit Converter", "Help & About"
 ])
+calc_view = None
+if page == "Intelligent Calculator":
+    calc_view = st.sidebar.radio(
+        "Intelligent Calculator",
+        ["Formula Calculator", "Calculation History"],
+        label_visibility="collapsed",
+    )
 if page == "Dashboard":
     render_dashboard()
 elif page == "Intelligent Calculator":
-        render_intelligent_calculator()
+    if calc_view == "Formula Calculator":
+        render_calculator()
+    else:
+        render_history()
 elif page == "Formula Library":
     render_library()
 elif page == "Scientific Constants":
