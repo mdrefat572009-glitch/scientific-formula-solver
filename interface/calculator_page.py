@@ -6,7 +6,7 @@ from engine.calculator import calculate, format_number
 from engine.explanation_engine import explain_selection, explain_result, explain_rejection, alternative_note
 from engine.unit_converter import convert, compatible_units
 from engine.formula_validator import validate_inputs, check_non_negative_time, check_division_by_zero
-
+from interface.history import add_history
 
 def render_calculator():
     db = DatabaseManager()
@@ -101,7 +101,18 @@ def render_calculator():
     else:
         st.metric(target, f"{format_number(result['value'])} {result['unit']}")
     st.write(explain_result(formula, result))
+        if result["ambiguous"]:
+            history_result = ", ".join(
+                f"{format_number(value)} {result['unit']}"
+                for value in result["values"]
+            )
+        else:
+            history_result = f"{format_number(result['value'])} {result['unit']}"
 
+        add_history(
+            f"{target}: {result['substituted']}",
+            history_result,
+        )
     with st.expander("Assumptions, conditions and limitations"):
         st.markdown("**Conditions**")
         for item in formula.get("conditions", []): st.write(f"- {item}")
