@@ -70,18 +70,21 @@ def localized(item, field, default=""):
 
 def render_language_selector():
     current = current_lang()
-    names = list(LANGUAGES.keys())
     current_name = "বাংলা" if current == "bn" else "English"
+    names = list(LANGUAGES.keys())
 
-    left, right = st.columns([7, 1])
+    left, right = st.columns([8, 1])
 
     with right:
-        selected = st.selectbox(
-            t("language"),
-            options=names,
-            index=names.index(current_name),
-            label_visibility="collapsed",
-            key="language_selector",
-        )
+        with st.popover("⚙️", help=t("language")):
+            st.markdown(f"**{t('language')}**")
+
+            selected = st.radio(
+                t("language"),
+                options=names,
+                index=names.index(current_name),
+                label_visibility="collapsed",
+                key="language_choice",
+            )
 
     st.session_state.lang = LANGUAGES[selected]
