@@ -4,7 +4,7 @@ Formula Engine is a scientific calculator and formula reference app. It selects 
 
 Live Web App: https://FormulaEngine-app.streamlit.app
 
-Download Android APK: https://github.com/MdRefat/Formula_Engine_App/releasesv1.0.2/latest
+Download Android APK: https://github.com/mdrefat572009-glitch/scientific-formula-solver/releases/latest
 
 ## Features
 
@@ -41,7 +41,7 @@ requirements.txt - Python dependencies
 
 Download the latest APK from the Releases page:
 
-https://github.com/MdRefat/Formula_Engine_App/releasesv1.0.2/latest
+https://github.com/mdrefat572009-glitch/scientific-formula-solver/releases/latest
 
 On your phone, open the downloaded APK and allow installation from unknown sources when prompted. The app loads the live Formula Engine website, so updates appear automatically.
 
